@@ -1,0 +1,55 @@
+{"environment":"development","level":"info","message":"🚀 SIH Timetable API running on http://localhost:4000","port":4000,"service":"sih-timetable-api","timestamp":"2025-09-17T14:04:34.017Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully","service":"sih-timetable-api","timestamp":"2025-09-17T14:04:45.260Z"}
+{"environment":"development","level":"info","message":"🚀 SIH Timetable API running on http://localhost:4000","port":4000,"service":"sih-timetable-api","timestamp":"2025-09-17T14:05:37.706Z"}
+{"level":"info","message":"Sample data requested","service":"sih-timetable-api","timestamp":"2025-09-17T14:06:06.992Z"}
+{"duration":"22ms","ip":"::1","level":"info","message":"Request completed","method":"GET","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:06:07.015Z","url":"/api/sample"}
+{"level":"info","message":"Sample data requested","service":"sih-timetable-api","timestamp":"2025-09-17T14:06:08.472Z"}
+{"duration":"3ms","ip":"::1","level":"info","message":"Request completed","method":"GET","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:06:08.476Z","url":"/api/sample"}
+{"level":"info","message":"Sample data requested","service":"sih-timetable-api","timestamp":"2025-09-17T14:06:09.109Z"}
+{"duration":"2ms","ip":"::1","level":"info","message":"Request completed","method":"GET","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:06:09.112Z","url":"/api/sample"}
+{"batches":3,"faculty":5,"level":"info","message":"Timetable generation started","rooms":6,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:09:50.581Z"}
+{"duration":"238ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":0,"timestamp":"2025-09-17T14:09:50.819Z"}
+{"duration":"239ms","error":"No valid timetable solutions found. Please check your constraints and try again.","level":"error","message":"Timetable generation failed","service":"sih-timetable-api","timestamp":"2025-09-17T14:09:50.820Z"}
+{"ip":"::1","level":"error","message":"Error occurred: No valid timetable solutions found. Please check your constraints and try again.","method":"POST","service":"sih-timetable-api","timestamp":"2025-09-17T14:09:50.821Z","url":"/api/solve"}
+{"duration":"251ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":400,"timestamp":"2025-09-17T14:09:50.823Z","url":"/api/solve"}
+{"level":"info","message":"Sample data requested","service":"sih-timetable-api","timestamp":"2025-09-17T14:19:17.629Z"}
+{"duration":"5ms","ip":"::1","level":"info","message":"Request completed","method":"GET","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:19:17.634Z","url":"/api/sample"}
+{"batches":2,"faculty":4,"level":"info","message":"Timetable generation started","rooms":3,"service":"sih-timetable-api","subjects":3,"timestamp":"2025-09-17T14:19:22.653Z"}
+{"duration":"2ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":3,"timestamp":"2025-09-17T14:19:22.655Z"}
+{"duration":"5ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:19:22.657Z","url":"/api/solve"}
+{"batches":2,"faculty":4,"level":"info","message":"Timetable generation started","rooms":3,"service":"sih-timetable-api","subjects":3,"timestamp":"2025-09-17T14:28:20.080Z"}
+{"duration":"1ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":3,"timestamp":"2025-09-17T14:28:20.081Z"}
+{"duration":"5ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:28:20.084Z","url":"/api/solve"}
+{"batches":3,"faculty":6,"level":"info","message":"Timetable generation started","rooms":5,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:32:18.505Z"}
+{"duration":"512ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":0,"timestamp":"2025-09-17T14:32:19.017Z"}
+{"duration":"512ms","error":"No valid timetable solutions found. Please check your constraints and try again.","level":"error","message":"Timetable generation failed","service":"sih-timetable-api","timestamp":"2025-09-17T14:32:19.017Z"}
+{"ip":"::1","level":"error","message":"Error occurred: No valid timetable solutions found. Please check your constraints and try again.","method":"POST","service":"sih-timetable-api","timestamp":"2025-09-17T14:32:19.018Z","url":"/api/solve"}
+{"duration":"515ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":400,"timestamp":"2025-09-17T14:32:19.019Z","url":"/api/solve"}
+{"batches":3,"faculty":6,"level":"info","message":"Timetable generation started","rooms":5,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:32:26.234Z"}
+{"duration":"464ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":0,"timestamp":"2025-09-17T14:32:26.699Z"}
+{"duration":"465ms","error":"No valid timetable solutions found. Please check your constraints and try again.","level":"error","message":"Timetable generation failed","service":"sih-timetable-api","timestamp":"2025-09-17T14:32:26.699Z"}
+{"ip":"::1","level":"error","message":"Error occurred: No valid timetable solutions found. Please check your constraints and try again.","method":"POST","service":"sih-timetable-api","timestamp":"2025-09-17T14:32:26.699Z","url":"/api/solve"}
+{"duration":"468ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":400,"timestamp":"2025-09-17T14:32:26.701Z","url":"/api/solve"}
+{"batches":3,"faculty":7,"level":"info","message":"Timetable generation started","rooms":5,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:33:52.135Z"}
+{"duration":"531ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":0,"timestamp":"2025-09-17T14:33:52.666Z"}
+{"duration":"532ms","error":"No valid timetable solutions found. Please check your constraints and try again.","level":"error","message":"Timetable generation failed","service":"sih-timetable-api","timestamp":"2025-09-17T14:33:52.667Z"}
+{"ip":"::1","level":"error","message":"Error occurred: No valid timetable solutions found. Please check your constraints and try again.","method":"POST","service":"sih-timetable-api","timestamp":"2025-09-17T14:33:52.667Z","url":"/api/solve"}
+{"duration":"533ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":400,"timestamp":"2025-09-17T14:33:52.668Z","url":"/api/solve"}
+{"environment":"development","level":"info","message":"🚀 SIH Timetable API running on http://localhost:4000","port":4000,"service":"sih-timetable-api","timestamp":"2025-09-17T14:36:47.503Z"}
+{"environment":"development","level":"info","message":"🚀 SIH Timetable API running on http://localhost:4000","port":4000,"service":"sih-timetable-api","timestamp":"2025-09-17T14:36:55.486Z"}
+{"batches":3,"faculty":7,"level":"info","message":"Timetable generation started","rooms":5,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:39:29.645Z"}
+{"duration":"53ms","error":"No valid timetable solutions found. Please check your constraints and try again.","level":"error","message":"Timetable generation failed","service":"sih-timetable-api","timestamp":"2025-09-17T14:39:29.698Z"}
+{"ip":"::1","level":"error","message":"Error occurred: Failed to generate timetables due to internal error. Please try again.","method":"POST","service":"sih-timetable-api","timestamp":"2025-09-17T14:39:29.699Z","url":"/api/solve"}
+{"duration":"67ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":500,"timestamp":"2025-09-17T14:39:29.704Z","url":"/api/solve"}
+{"batches":3,"faculty":7,"level":"info","message":"Timetable generation started","rooms":5,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:39:36.663Z"}
+{"duration":"25ms","error":"No valid timetable solutions found. Please check your constraints and try again.","level":"error","message":"Timetable generation failed","service":"sih-timetable-api","timestamp":"2025-09-17T14:39:36.688Z"}
+{"ip":"::1","level":"error","message":"Error occurred: Failed to generate timetables due to internal error. Please try again.","method":"POST","service":"sih-timetable-api","timestamp":"2025-09-17T14:39:36.689Z","url":"/api/solve"}
+{"duration":"29ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":500,"timestamp":"2025-09-17T14:39:36.691Z","url":"/api/solve"}
+{"batches":3,"faculty":8,"level":"info","message":"Timetable generation started","rooms":5,"service":"sih-timetable-api","subjects":5,"timestamp":"2025-09-17T14:44:14.969Z"}
+{"duration":"2ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":3,"timestamp":"2025-09-17T14:44:14.971Z"}
+{"duration":"9ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:44:14.977Z","url":"/api/solve"}
+{"level":"info","message":"Sample data requested","service":"sih-timetable-api","timestamp":"2025-09-17T14:45:07.341Z"}
+{"duration":"3ms","ip":"::1","level":"info","message":"Request completed","method":"GET","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:45:07.344Z","url":"/api/sample"}
+{"batches":2,"faculty":4,"level":"info","message":"Timetable generation started","rooms":3,"service":"sih-timetable-api","subjects":3,"timestamp":"2025-09-17T14:45:13.332Z"}
+{"duration":"0ms","level":"info","message":"Timetable generation completed","options":{"maxAttempts":3000,"maxSolutions":3,"timeLimitMs":5000},"service":"sih-timetable-api","solutionsFound":3,"timestamp":"2025-09-17T14:45:13.332Z"}
+{"duration":"4ms","ip":"::1","level":"info","message":"Request completed","method":"POST","service":"sih-timetable-api","statusCode":200,"timestamp":"2025-09-17T14:45:13.335Z","url":"/api/solve"}
